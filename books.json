@@ -1,0 +1,401 @@
+[
+  {
+    "title": "It's Only the Himalayas",
+    "category": "Travel",
+    "price": 45.17,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond",
+    "category": "Travel",
+    "price": 49.43,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "See America: A Celebration of Our National Parks & Treasured Sites",
+    "category": "Travel",
+    "price": 48.87,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel",
+    "category": "Travel",
+    "price": 36.94,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "Under the Tuscan Sun",
+    "category": "Travel",
+    "price": 37.33,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "A Summer In Europe",
+    "category": "Travel",
+    "price": 44.34,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "The Great Railway Bazaar",
+    "category": "Travel",
+    "price": 30.54,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "A Year in Provence (Provence #1)",
+    "category": "Travel",
+    "price": 56.88,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
+    "category": "Travel",
+    "price": 23.21,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "Neither Here nor There: Travels in Europe",
+    "category": "Travel",
+    "price": 38.95,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "1,000 Places to See Before You Die",
+    "category": "Travel",
+    "price": 26.08,
+    "rating": 5,
+    "in_stock": true
+  },
+  {
+    "title": "Sharp Objects",
+    "category": "Mystery",
+    "price": 47.82,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "In a Dark, Dark Wood",
+    "category": "Mystery",
+    "price": 19.63,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "The Past Never Ends",
+    "category": "Mystery",
+    "price": 56.5,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "A Murder in Time",
+    "category": "Mystery",
+    "price": 16.64,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "The Murder of Roger Ackroyd (Hercule Poirot #4)",
+    "category": "Mystery",
+    "price": 44.1,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "The Last Mile (Amos Decker #2)",
+    "category": "Mystery",
+    "price": 54.21,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "That Darkness (Gardiner and Renner #1)",
+    "category": "Mystery",
+    "price": 13.92,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "Tastes Like Fear (DI Marnie Rome #3)",
+    "category": "Mystery",
+    "price": 10.69,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "A Time of Torment (Charlie Parker #14)",
+    "category": "Mystery",
+    "price": 48.35,
+    "rating": 5,
+    "in_stock": true
+  },
+  {
+    "title": "A Study in Scarlet (Sherlock Holmes #1)",
+    "category": "Mystery",
+    "price": 16.73,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "Poisonous (Max Revere Novels #3)",
+    "category": "Mystery",
+    "price": 26.8,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "Murder at the 42nd Street Library (Raymond Ambler #1)",
+    "category": "Mystery",
+    "price": 54.36,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "Most Wanted",
+    "category": "Mystery",
+    "price": 35.28,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "Hide Away (Eve Duncan #20)",
+    "category": "Mystery",
+    "price": 11.84,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "Boar Island (Anna Pigeon #19)",
+    "category": "Mystery",
+    "price": 59.48,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "The Widow",
+    "category": "Mystery",
+    "price": 27.26,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "Playing with Fire",
+    "category": "Mystery",
+    "price": 13.71,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "What Happened on Beale Street (Secrets of the South Mysteries #2)",
+    "category": "Mystery",
+    "price": 25.37,
+    "rating": 5,
+    "in_stock": true
+  },
+  {
+    "title": "The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1)",
+    "category": "Mystery",
+    "price": 52.3,
+    "rating": 5,
+    "in_stock": true
+  },
+  {
+    "title": "Delivering the Truth (Quaker Midwife Mystery #1)",
+    "category": "Mystery",
+    "price": 20.89,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "The Mysterious Affair at Styles (Hercule Poirot #1)",
+    "category": "Mystery",
+    "price": 24.8,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "In the Woods (Dublin Murder Squad #1)",
+    "category": "Mystery",
+    "price": 38.38,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "The Silkworm (Cormoran Strike #2)",
+    "category": "Mystery",
+    "price": 23.05,
+    "rating": 5,
+    "in_stock": true
+  },
+  {
+    "title": "The Exiled",
+    "category": "Mystery",
+    "price": 43.45,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "The Cuckoo's Calling (Cormoran Strike #1)",
+    "category": "Mystery",
+    "price": 19.21,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "Extreme Prey (Lucas Davenport #26)",
+    "category": "Mystery",
+    "price": 25.4,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "Career of Evil (Cormoran Strike #3)",
+    "category": "Mystery",
+    "price": 24.72,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1)",
+    "category": "Mystery",
+    "price": 57.7,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "The Girl You Lost",
+    "category": "Mystery",
+    "price": 12.29,
+    "rating": 5,
+    "in_stock": true
+  },
+  {
+    "title": "The Girl In The Ice (DCI Erika Foster #1)",
+    "category": "Mystery",
+    "price": 15.85,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "Blood Defense (Samantha Brinkman #1)",
+    "category": "Mystery",
+    "price": 20.3,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "1st to Die (Women's Murder Club #1)",
+    "category": "Mystery",
+    "price": 53.98,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "The Most Perfect Thing: Inside (and Outside) a Bird's Egg",
+    "category": "Science",
+    "price": 42.96,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine",
+    "category": "Science",
+    "price": 57.36,
+    "rating": 5,
+    "in_stock": true
+  },
+  {
+    "title": "Sorting the Beef from the Bull: The Science of Food Fraud Forensics",
+    "category": "Science",
+    "price": 44.74,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "Tipping Point for Planet Earth: How Close Are We to the Edge?",
+    "category": "Science",
+    "price": 37.55,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "The Fabric of the Cosmos: Space, Time, and the Texture of Reality",
+    "category": "Science",
+    "price": 55.91,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "Diary of a Citizen Scientist: Chasing Tiger Beetles and Other New Ways of Engaging the World",
+    "category": "Science",
+    "price": 28.41,
+    "rating": 1,
+    "in_stock": true
+  },
+  {
+    "title": "The Origin of Species",
+    "category": "Science",
+    "price": 10.01,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "The Grand Design",
+    "category": "Science",
+    "price": 13.76,
+    "rating": 3,
+    "in_stock": true
+  },
+  {
+    "title": "Peak: Secrets from the New Science of Expertise",
+    "category": "Science",
+    "price": 16.28,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "The Elegant Universe: Superstrings, Hidden Dimensions, and the Quest for the Ultimate Theory",
+    "category": "Science",
+    "price": 13.03,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "The Disappearing Spoon: And Other True Tales of Madness, Love, and the History of the World from the Periodic Table of the Elements",
+    "category": "Science",
+    "price": 57.35,
+    "rating": 5,
+    "in_stock": true
+  },
+  {
+    "title": "Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character",
+    "category": "Science",
+    "price": 25.83,
+    "rating": 2,
+    "in_stock": true
+  },
+  {
+    "title": "Seven Brief Lessons on Physics",
+    "category": "Science",
+    "price": 30.6,
+    "rating": 4,
+    "in_stock": true
+  },
+  {
+    "title": "The Selfish Gene",
+    "category": "Science",
+    "price": 29.45,
+    "rating": 1,
+    "in_stock": true
+  }
+]
